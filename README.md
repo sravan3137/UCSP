@@ -44,3 +44,4 @@ MONGODB_URI is the connection string used by Mongoose to connect your backend to
 You can obtain this connection string by creating a cluster in MongoDB Atlas at https://www.mongodb.com/products/platform/atlas-database and then using the “Connect” → “MongoDB Drivers”->copy connection string and paste in .env
 
 JWT_SECRETKEY_1 should be any long, random string that you use as the secret for signing your JWTs.
+*Created by [sravan3137](https://github.com/sravan3137)*
